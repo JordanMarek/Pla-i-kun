@@ -1,0 +1,484 @@
+********************************************************************************
+***                       Micro-Cap 12.2.0.2 (64 bit)                        ***
+***                                                                          ***
+***                                                                          ***
+***                         Dynamic DC of plasic_kun                         ***
+***                           25.10.2024 17:30:52                            ***
+********************************************************************************
+
+*****************************************************
+***                Temperature=27                 ***
+*****************************************************
+
+Temperature=27
+
+DC Operating Point Voltages
+===========================
+Node              Voltage  Node              Voltage 
+1                 12.000   2                 12.000  
+3                 11.358   4                  8.219  
+5                655.721m  6                 12.000  
+7                 17.253m  8                  8.219  
+9                  7.643   10                17.971m 
+KOND              17.964m  OUT               32.457m 
+X1.TRIGLEV         3.822   X1.5              11.358  
+X1.6           1.965E-021  X1.X4$.A          11.358  
+X1.X5$.A           1.141n  X1.X6$.A         917.397m 
+$G_555_VSS         0.000   $G_555_VDD        11.400  
+X1.X1$.AIN        -1.174   X1.X1$.VTH         6.560  
+X1.X3$.VIOH      624.000u  X1.X3$.VIOL        1.632m 
+X1.X3$.VDDRES     11.318   X1.X3$.VSSRES     31.431m 
+X1.X4$.AIN         1.169   X1.X4$.VTH         6.560  
+X1.X5$.AIN        -1.177   X1.X5$.VTH         6.560  
+X1.X6$.VIOH      624.000u  X1.X6$.VIOL        1.632m 
+X1.X6$.VDDRES      1.047   X1.X6$.VSSRES    911.642u 
+
+DC Operating Point Digital States
+=================================
+Node     State Node     State Node     State Node     State Node     State
+X1.7     1     7$ATOD   0     12$DTOA  0     X1.X4$.D 1     X1.X5$.D 0    
+X1.X6$.D 1    
+
+
+Operating Point for Devices of Type Diode
+=========================================
+Instance:                    D1                 D2          X1.X1$.D1
+Using model:             1N4007        LW_L28S-TYP            D74CLMP
+
+Capacitance Terms:
+CAP                      1.283u             0.000              1.421p
+
+Current Terms:
+ID                       7.798m             5.501m           -11.393p
+
+Resistance Terms:
+REQ                      5.622             13.373              1.000T
+
+Voltage Terms:
+VD                     641.646m             3.139            -11.383 
+
+Power DC Terms:
+PD                       5.003m            17.269m           129.681p
+PS                       0.000              0.000              0.000 
+
+DC Pin Currents:
+Id                       7.798m             5.501m           -11.393p
+
+Condition:
+State                        ON                 ON                OFF
+
+Device Variables:
+area                     1.000              1.000              1.000 
+ic                       0.000              0.000              0.000 
+
+
+Instance:             X1.X1$.D2          X1.X4$.D1          X1.X4$.D2
+Using model:            D74CLMP            D74CLMP            D74CLMP
+
+Capacitance Terms:
+CAP                      4.957p             4.899p             1.422p
+
+Current Terms:
+ID                     -22.121f           -49.647f           -11.368p
+
+Resistance Terms:
+REQ                    834.429G           928.272G             1.000T
+
+Voltage Terms:
+VD                     -17.253m           -41.646m           -11.358 
+
+Power DC Terms:
+PD                       0.382f             2.068f           129.126p
+PS                       0.000              0.000              0.000 
+
+DC Pin Currents:
+Id                     -22.121f           -49.647f           -11.368p
+
+Condition:
+State                       OFF                OFF                OFF
+
+Device Variables:
+area                     1.000              1.000              1.000 
+ic                       0.000              0.000              0.000 
+
+
+Instance:             X1.X5$.D1          X1.X5$.D2
+Using model:            D74CLMP            D74CLMP
+
+Capacitance Terms:
+CAP                      1.420p             5.000p
+
+Current Terms:
+ID                     -11.410p        -1.582E-021
+
+Resistance Terms:
+REQ                      1.000T           721.170G
+
+Voltage Terms:
+VD                     -11.400             -1.141n
+
+Power DC Terms:
+PD                     130.074p         1.805E-030
+PS                       0.000              0.000 
+
+DC Pin Currents:
+Id                     -11.410p        -1.582E-021
+
+Condition:
+State                       OFF                OFF
+
+Device Variables:
+area                     1.000              1.000 
+ic                       0.000              0.000 
+
+
+
+Operating Point for Devices of Type Bipolar Junction Transistors NPN
+====================================================================
+Instance:                    Q1              X1.Q1
+Using model:             BC846B             X1.DIS
+
+Beta Terms:
+BETADC                   1.076              3.251m
+BETAAC                 227.689             50.083 
+
+Capacitance Terms:
+CPI                     71.103p             1.857p
+CMU                    215.605p             1.837p
+CBX                      0.000              0.000 
+CJS                      0.000              0.000 
+
+Conductance Terms:
+GM                      87.628m             4.913 
+
+Current Terms:
+IB                       1.054m           129.181m
+IC                       1.134m           420.014u
+
+Resistance Terms:
+RPI                      2.598K            10.194 
+RX                       0.000              0.000 
+RO                      49.389            204.228m
+
+Voltage Terms:
+VBE                    655.721m           917.397m
+VBC                    638.468m           899.427m
+VCE                     17.253m            17.971m
+
+Frequency Terms:
+FT                    48.643MEG           211.657G
+
+Power DC Terms:
+PD                     711.000u           118.518m
+PS                       0.000              0.000 
+
+DC Pin Currents:
+Ib                       1.054m           129.181m
+Ic                       1.134m           420.014u
+Ie                      -2.189m          -129.601m
+Is                       0.000              0.000 
+
+Condition:
+State                       SAT                HOT
+
+Device Variables:
+area                     1.000              1.000 
+vbe                      0.000              0.000 
+vce                      0.000              0.000 
+
+
+
+Operating Point for Devices of Type Resistor
+============================================
+Instance:                     R1                 R2                 R3
+V                       -11.344           -655.721m            11.341 
+Power DC Terms:
+PD                       12.869m            52.435u            12.862m
+
+DC Pin Currents:
+Ir                       -1.134m           -79.966u             1.134m
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:                     R4                 R5                 R6
+V                        -8.219           -575.658m           -11.340 
+Power DC Terms:
+PD                       45.034m            12.273u             4.763m
+
+DC Pin Currents:
+Ir                       -5.479m           -21.321u          -420.014u
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:                     R7                 R8      ZAPALOVANI.R1
+V                        -6.467u           -32.457m            -1.134u
+Power DC Terms:
+PD                        0.232f             1.053n             1.287n
+
+DC Pin Currents:
+Ir                      -35.928p           -32.457n            -1.134m
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:          ZAPALOVANI.R2        MODULACE.R1        MODULACE.R2
+V                        12.000              5.501u             8.219 
+Power DC Terms:
+PD                      144.000p            30.257n            67.551p
+
+DC Pin Currents:
+Ir                       12.000p             5.501m             8.219p
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:                  X1.R1              X1.R2              X1.R3
+V                        -3.715             -3.822             -3.822 
+Power DC Terms:
+PD                        2.760m             2.921m             2.921m
+
+DC Pin Currents:
+Ir                     -743.010u          -764.331u          -764.331u
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:                  X1.R6              X1.R7              X1.R8
+V                       -17.964m           -17.964m             1.141n
+Power DC Terms:
+PD                      322.708f           322.708f         1.302E-020
+
+DC Pin Currents:
+Ir                      -17.964p           -17.964p            11.410p
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:                  X1.R9          X1.X1$.R1          X1.X2$.R1
+V                        -1.132n             6.560             11.400 
+Power DC Terms:
+PD                    1.281E-020            43.034u           129.960n
+
+DC Pin Currents:
+Ir                      -11.319p             6.560u            11.400n
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:              X1.X2$.R2          X1.X2$.R3          X1.X3$.R1
+V                         0.000              0.000            624.000u
+Power DC Terms:
+PD                        0.000              0.000            389.376f
+
+DC Pin Currents:
+Ir                        0.000              0.000            624.000p
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:              X1.X3$.R2        X1.X3$.RPOW        X1.X3$.RGND
+V                         1.632m            82.207m           -31.431m
+Power DC Terms:
+PD                        2.663p            84.339u            32.245u
+
+DC Pin Currents:
+Ir                        1.632n             1.026m            -1.026m
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:              X1.X4$.R1          X1.X5$.R1          X1.X6$.R1
+V                         6.560              6.560            624.000u
+Power DC Terms:
+PD                       43.034u            43.034u           389.376f
+
+DC Pin Currents:
+Ir                        6.560u             6.560u           624.000p
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:              X1.X6$.R2        X1.X6$.RPOW        X1.X6$.RGND
+V                         1.632m            10.353           -911.642u
+Power DC Terms:
+PD                        2.663p             1.338             27.127n
+
+DC Pin Currents:
+Ir                        1.632n           129.211m           -29.756u
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:        X1.X3$.N1.rhigh     X1.X3$.N1.rlow    X1.X6$.N1.rhigh
+V                        11.285             -1.026m           129.211m
+Power DC Terms:
+PD                       11.578m             1.052u            16.695m
+
+DC Pin Currents:
+Ir                        1.026m            -1.026m           129.211m
+
+Device Variables:
+tc1                       0.000              0.000              0.000 
+tc2                       0.000              0.000              0.000 
+
+
+Instance:         X1.X6$.N1.rlow
+V                      -916.486m
+Power DC Terms:
+PD                       27.271u
+
+DC Pin Currents:
+Ir                      -29.756u
+
+Device Variables:
+tc1                       0.000 
+tc2                       0.000 
+
+
+
+Operating Point for Devices of Type Capacitor
+=============================================
+Instance:                     C1                 C2                 C3
+V                        -7.643            -17.964m           -32.457m
+Power DC Terms:
+PS                        0.000              0.000              0.000 
+
+DC Pin Currents:
+Ic                        0.000              0.000              0.000 
+
+Device Variables:
+ic                        0.000              0.000              0.000 
+
+
+Instance:                  X1.C3              X1.C4              X1.C5
+V                        -1.141n           -11.358             32.457m
+Power DC Terms:
+PS                        0.000              0.000              0.000 
+
+DC Pin Currents:
+Ic                        0.000              0.000              0.000 
+
+Device Variables:
+ic                        0.000              0.000              0.000 
+
+
+Instance:              X1.X1$.C1       X1.X3$.CLOAD          X1.X4$.C1
+V                        17.253m            32.457m            11.358 
+Power DC Terms:
+PS                        0.000              0.000              0.000 
+
+DC Pin Currents:
+Ic                        0.000              0.000              0.000 
+
+Device Variables:
+ic                        0.000              0.000              0.000 
+
+
+Instance:              X1.X5$.C1       X1.X6$.CLOAD
+V                         1.141n           917.397m
+Power DC Terms:
+PS                        0.000              0.000 
+
+DC Pin Currents:
+Ic                        0.000              0.000 
+
+Device Variables:
+ic                        0.000              0.000 
+
+
+
+Operating Point for Devices of Type Function Source
+===================================================
+Instance:                 X1.E1              X1.E2          X1.X1$.E2
+V                       11.358          1.965E-021            -1.174 
+Power DC Terms:
+PG                     128.562p        -2.242E-032             0.000 
+
+DC Pin Currents:
+ISource                -11.319p            11.410p             0.000 
+
+
+Instance:             X1.X4$.E2          X1.X5$.E2
+V                        1.169             -1.177 
+Power DC Terms:
+PG                       0.000              0.000 
+
+DC Pin Currents:
+ISource                  0.000              0.000 
+
+
+
+Operating Point for Devices of Type SPICE Source
+================================================
+Instance:                    V1                 V2      ZAPALOVANI.V1
+V                       12.000             12.000              0.000 
+Power DC Terms:
+PG                      93.573m            13.613m             0.000 
+
+DC Pin Currents:
+ISource                 -7.798m            -1.134m            -1.134m
+
+
+Instance:           MODULACE.V1          X1.X2$.V1          X1.X2$.V2
+V                        0.000             11.400              0.000 
+Power DC Terms:
+PG                       0.000              1.485              0.000 
+
+DC Pin Currents:
+ISource                  5.501m          -130.236m             1.056m
+
+
+
+Operating Point for Devices of Type Table Source
+================================================
+Instance:             X1.X1$.E1          X1.X3$.E1          X1.X3$.E2
+V                        6.560            624.000u             1.632m
+Power DC Terms:
+PG                      43.034u           389.376f             2.663p
+
+DC Pin Currents:
+ISource                 -6.560u          -624.000p            -1.632n
+
+
+Instance:             X1.X4$.E1          X1.X5$.E1          X1.X6$.E1
+V                        6.560              6.560            624.000u
+Power DC Terms:
+PG                      43.034u            43.034u           389.376f
+
+DC Pin Currents:
+ISource                 -6.560u            -6.560u          -624.000p
+
+
+Instance:             X1.X6$.E2
+V                        1.632m
+Power DC Terms:
+PG                       2.663p
+
+DC Pin Currents:
+ISource                 -1.632n
+
+
